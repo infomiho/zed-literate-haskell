@@ -1,0 +1,11 @@
+id = "literate-haskell"
+name = "Literate Haskell"
+version = "0.0.1"
+schema_version = 1
+authors = ["infomiho"]
+description = "Literate Haskell (.lhs) syntax highlighting for Zed"
+repository = "https://github.com/ilakovac/zed-literate-haskell"
+
+[grammars.haskell_literate]
+repository = "https://github.com/LaurentRDC/tree-sitter-haskell-literate"
+rev = "8ad7bd1b1595f4cc1a4ccc775d4a3c460f43a596"

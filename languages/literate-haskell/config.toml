@@ -1,0 +1,5 @@
+name = "Literate Haskell"
+grammar = "haskell_literate"
+path_suffixes = ["lhs"]
+line_comments = ["-- "]
+block_comment = ["{- ", " -}"]

@@ -1,0 +1,5 @@
+# Zed extension build cache
+grammars/
+
+# Claude Code settings
+.claude/
